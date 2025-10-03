@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Shree",
+    "email": "shree@cakeshop.com",
+    "password": "123456",
+    "role": "staff"
+  },
+  {
+    "id": 2,
+    "name": "Pranjali",
+    "email": "pranjali@cakeshop.com",
+    "password": "secret456",
+    "role": "staff"
+  },
+  {
+    "id": 3,
+    "name": "Harish Kodam",
+    "email": "harish@cakeshop.com",
+    "password": "admin789",
+    "role": "admin"
+  }
+]

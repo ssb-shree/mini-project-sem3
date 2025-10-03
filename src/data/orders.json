@@ -1,0 +1,56 @@
+[
+  {
+    "id": 101,
+    "customerData": {
+      "name": "John Doe",
+      "phone": "+91-9876543210",
+      "email": "john@example.com",
+      "address": "123 Baker Street, Mumbai"
+    },
+    "cakeDetails": {
+      "flavor": "Chocolate",
+      "size": "Medium",
+      "layers": 2,
+      "shape": "Round",
+      "instructions": "Add extra choco chips on top"
+    },
+    "status": "pending",
+    "createdAt": "2025-10-03T10:00:00Z"
+  },
+  {
+    "id": 102,
+    "customerData": {
+      "name": "Emily Smith",
+      "phone": "+91-9988776655",
+      "email": "emily@example.com",
+      "address": "45 Cake Lane, Pune"
+    },
+    "cakeDetails": {
+      "flavor": "Vanilla",
+      "size": "Large",
+      "layers": 3,
+      "shape": "Square",
+      "instructions": "Write 'Happy Birthday Emily!' in pink icing"
+    },
+    "status": "in-progress",
+    "createdAt": "2025-10-03T11:15:00Z"
+  },
+  {
+    "id": 103,
+    "customerData": {
+      "name": "Michael Johnson",
+      "phone": "+91-9123456789",
+      "email": "michael@example.com",
+      "address": "78 Pastry Avenue, Delhi"
+    },
+    "cakeDetails": {
+      "flavor": "Red Velvet",
+      "size": "Small",
+      "layers": 1,
+      "shape": "Heart",
+      "instructions": "Add some frosting and small red roses"
+    },
+    "status": "completed",
+    "createdAt": "2025-10-02T16:30:00Z"
+  }
+]
